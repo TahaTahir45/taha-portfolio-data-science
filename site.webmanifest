@@ -1,0 +1,9 @@
+{
+  "name": "Taha Tahir — Data Scientist & AI Automation Engineer",
+  "short_name": "Taha Tahir",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#03060c",
+  "theme_color": "#03060c",
+  "icons": [{ "src": "/assets/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
